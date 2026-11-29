@@ -11,3 +11,8 @@
 - Pandas 
 - Scikit-learn 
 a- Git et GitHub 
+## Fonctionnalités prévus
+-chargement des données.
+-prétraitement des données.
+-Entrainement d'un modele.
+-Prediction de la reussite des etudiants.
